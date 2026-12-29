@@ -8,6 +8,18 @@ The model extends the Standard Model by introducing a real scalar singlet \(S\).
 
 The interaction between the singlet scalar and the Standard Model Higgs field is described by a Higgs-portal coupling. The dark matter mass and Higgs-portal coupling are varied to study their effects on the thermal relic abundance.
 
+The scalar potential of the model is given by
+
+$$
+V(H,S) = -\mu_H^2 H^\dagger H
++ \lambda_H (H^\dagger H)^2
++ \frac{1}{2}\mu_S^2 S^2
++ \frac{\lambda_S}{4}S^4
++ \frac{\lambda_{HS}}{2}H^\dagger H S^2.
+$$
+
+Here, $H$ denotes the Standard Model Higgs doublet and $S$ is the real scalar singlet. The parameter $\lambda_{HS}$ controls the interaction between the Higgs field and the dark matter candidate.
+
 ## Tools and software
 
 The project uses:
