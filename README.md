@@ -31,15 +31,15 @@ The project uses:
 
 A numerical scan of the dark matter mass was performed over the range
 
-\[
-10\ \mathrm{GeV} \leq m_{\rm DM} \leq 1000\ \mathrm{GeV},
-\]
+$$
+10\,\mathrm{GeV} \leq m_{\rm DM} \leq 1000\,\mathrm{GeV},
+$$
 
 for three Higgs-portal coupling values,
 
-\[
-\lambda_{HS}=0.05,\quad 0.07,\quad 0.10.
-\]
+$$
+\lambda_{HS} = 0.05,\quad 0.07,\quad 0.10.
+$$
 
 The relic-density values in this scan were calculated using micrOMEGAs. Python was used to process the output and generate the mass-versus-relic-density plot.
 
