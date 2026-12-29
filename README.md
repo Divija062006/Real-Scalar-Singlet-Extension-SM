@@ -11,11 +11,13 @@ The interaction between the singlet scalar and the Standard Model Higgs field is
 The scalar potential of the model is given by
 
 $$
-V(H,S) = -\mu_H^2 H^\dagger H
-+ \lambda_H (H^\dagger H)^2
-+ \frac{1}{2}\mu_S^2 S^2
-+ \frac{\lambda_S}{4}S^4
-+ \frac{\lambda_{HS}}{2}H^\dagger H S^2.
+\begin{aligned}
+V(H,S) ={}& -\mu_H^2 H^\dagger H
++ \lambda_H (H^\dagger H)^2 \\
+&+ \frac{1}{2}\mu_S^2 S^2
++ \frac{\lambda_S}{4}S^4 \\
+&+ \frac{\lambda_{HS}}{2}H^\dagger H S^2.
+\end{aligned}
 $$
 
 Here, $H$ denotes the Standard Model Higgs doublet and $S$ is the real scalar singlet. The parameter $\lambda_{HS}$ controls the interaction between the Higgs field and the dark matter candidate.
