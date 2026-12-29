@@ -43,7 +43,7 @@ $$
 
 The relic-density values in this scan were calculated using micrOMEGAs. Python was used to process the output and generate the mass-versus-relic-density plot.
 
-The scan includes the region near the Higgs resonance, \(m_{\rm DM}\simeq m_h/2\), where Higgs-mediated annihilation can significantly affect the predicted relic abundance.
+The scan includes the region near the Higgs resonance, $m_{\rm DM} \simeq m_h/2$, where Higgs-mediated annihilation can significantly affect the predicted relic abundance.
 
 ## Repository contents
 
