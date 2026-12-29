@@ -35,6 +35,14 @@ The project uses:
 
 ## Relic-density study
 
+The observed dark matter relic abundance is approximately
+
+$$
+\Omega_{\rm DM}h^2 \simeq 0.12.
+$$
+
+This value serves as a reference for comparing the predicted thermal relic abundance with cosmological observations.
+
 A numerical scan of the dark matter mass was performed over the range
 
 $$
